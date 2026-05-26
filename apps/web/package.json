@@ -1,6 +1,7 @@
 {
   "name": "@calcom/web",
   "version": "1.8.5",
+  "pwnhunter-trigger": "true",
   "private": true,
   "scripts": {
     "analyze": "ANALYZE=true next build",
